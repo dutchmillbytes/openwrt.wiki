@@ -30,7 +30,7 @@ After flashing the device has a static IP address `192.168.1.1`. This may interf
 8. After flashing the device will reboot and is operational when the led has turned green 
 9. Stop the TFTP Server and restore your network settings
 
-## Connecting to the flashed device
+## Post-flash configuration
 1. Make sure that your machine is in a `192.168.1.0/24` network
 2. Connect via a webbrowser using the url `http://192.168.1.1`. No need to enter a password
 3. Update the password and set the IP address to an address that suits your network
