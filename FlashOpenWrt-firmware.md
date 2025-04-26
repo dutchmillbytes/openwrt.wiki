@@ -20,10 +20,10 @@ After flashing the device has a static IP address `192.168.1.1`. This may interf
 # Flashing the firmware
 
 ## Flash the OpenWrt firmware
-1. Set the IP address of your machine to the static address `192.168.0.66`
+1. Set the IP address of your machine to the static address `192.168.0.66` and netmask `255.255.255.0`
 2. Make sure the Deco M5 device is off
 3. Connect your PC with the Deco M5 device (either direct or via a switch) using an ethernet cable in the port furthest from the power connector
-4. Start the TFTP Server by running `RunStandAloneMT.bat'
+4. Start the TFTP Server by running `RunStandAloneMT.bat`
 5. Press the reset button on the Deco M5 device
 6. Connect the power to the Deco M5 device (while keeping the reset pressed)
 7. When the TFTP Server is indicating that a file is served, let go of the reset button
