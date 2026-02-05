@@ -1,6 +1,7 @@
 # Preparation
 
 ## Install TFTP Server
+### Windows
 You can use any TFTP server software, but a simple and effective example is OpenTFTPServer which can be found on https://sourceforge.net/projects/tftp-server/files/tftp%20server%20multithreaded/. After installing you need to edit the `config.ini` file with the following settings:
 ```
 [LISTEN-ON]
